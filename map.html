@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>九州同韵 · 文化地图 - 文脉共承</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/map.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>文脉共承</h1>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" class="nav-link" data-lang-key="nav_home">首页</a></li>
+                    <li><a href="video.html" class="nav-link" data-lang-key="nav_video">视频课堂</a></li>
+                    <li><a href="community.html" class="nav-link" data-lang-key="nav_community">文化社区</a></li>
+                    <li><a href="profile.html" class="nav-link" data-lang-key="nav_profile">个人中心</a></li>
+                    <li><a href="shop.html" class="nav-link" data-lang-key="nav_shop">匠心商城</a></li>
+                    <li><a href="map.html" class="nav-link active" data-lang-key="nav_map">文化地图</a></li>
+                </ul>
+            </nav>
+            <div class="nav-right">
+                <a href="profile.html" class="user-avatar">
+                    <i class="fas fa-user-circle"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主要内容 -->
+    <main class="main-content">
+        <!-- 页面标题 -->
+        <section class="page-title">
+            <div class="container">
+                <h1 data-lang-key="map_title">九州同韵 · 文化地图</h1>
+                <p data-lang-key="map_subtitle">探索中华大地上的非物质文化遗产分布</p>
+            </div>
+        </section>
+
+        <!-- 地图区域 -->
+        <section class="map-section">
+            <div class="container">
+                <div class="map-container">
+                    <!-- 中国地图 -->
+                    <div class="map-wrapper">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=China%20map%20with%20red%20background%20and%20golden%20outline%2C%20showing%20regions%20of%20North%20China%2C%20Northeast%2C%20East%20China%2C%20Central%20China%2C%20South%20China%2C%20Southwest%20and%20Northwest%2C%20traditional%20Chinese%20style&image_size=landscape_16_9" alt="中国文化地图" class="china-map">
+                        
+                        <!-- 地图热点区域 -->
+                        <map name="china-map" id="china-map">
+                            <!-- 华北地区 -->
+                            <area shape="poly" coords="400,100,500,120,520,200,420,180" href="#" alt="华北" data-region="north">
+                            <!-- 东北地区 -->
+                            <area shape="poly" coords="550,80,650,100,680,200,580,180" href="#" alt="东北" data-region="northeast">
+                            <!-- 华东地区 -->
+                            <area shape="poly" coords="450,220,550,240,580,320,480,300" href="#" alt="华东" data-region="east">
+                            <!-- 华中地区 -->
+                            <area shape="poly" coords="400,250,480,270,500,350,420,330" href="#" alt="华中" data-region="central">
+                            <!-- 华南地区 -->
+                            <area shape="poly" coords="420,350,500,370,520,450,440,430" href="#" alt="华南" data-region="south">
+                            <!-- 西南地区 -->
+                            <area shape="poly" coords="300,300,380,320,400,400,320,380" href="#" alt="西南" data-region="southwest">
+                            <!-- 西北地区 -->
+                            <area shape="poly" coords="200,150,300,170,320,250,220,230" href="#" alt="西北" data-region="northwest">
+                        </map>
+
+                        <!-- 文化交融节点 -->
+                        <div class="cultural-nodes">
+                            <div class="node" style="top: 150px; left: 450px;" data-city="西安">
+                                <div class="node-dot"></div>
+                                <div class="node-label">西安</div>
+                            </div>
+                            <div class="node" style="top: 200px; left: 480px;" data-city="洛阳">
+                                <div class="node-dot"></div>
+                                <div class="node-label">洛阳</div>
+                            </div>
+                            <div class="node" style="top: 300px; left: 350px;" data-city="成都">
+                                <div class="node-dot"></div>
+                                <div class="node-label">成都</div>
+                            </div>
+                            <div class="node" style="top: 250px; left: 500px;" data-city="武汉">
+                                <div class="node-dot"></div>
+                                <div class="node-label">武汉</div>
+                            </div>
+                            <div class="node" style="top: 350px; left: 500px;" data-city="广州">
+                                <div class="node-dot"></div>
+                                <div class="node-label">广州</div>
+                            </div>
+                            <div class="node" style="top: 200px; left: 300px;" data-city="兰州">
+                                <div class="node-dot"></div>
+                                <div class="node-label">兰州</div>
+                            </div>
+                            <div class="node" style="top: 100px; left: 350px;" data-city="呼和浩特">
+                                <div class="node-dot"></div>
+                                <div class="node-label">呼和浩特</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 地区快捷入口 -->
+                    <div class="region-buttons">
+                        <button class="region-btn" data-region="north" data-lang-key="north_region">华北地区</button>
+                        <button class="region-btn" data-region="northeast" data-lang-key="northeast_region">东北地区</button>
+                        <button class="region-btn" data-region="east" data-lang-key="east_region">华东地区</button>
+                        <button class="region-btn" data-region="central" data-lang-key="central_region">华中地区</button>
+                        <button class="region-btn" data-region="south" data-lang-key="south_region">华南地区</button>
+                        <button class="region-btn" data-region="southwest" data-lang-key="southwest_region">西南地区</button>
+                        <button class="region-btn" data-region="northwest" data-lang-key="northwest_region">西北地区</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 地区非遗弹窗 -->
+    <div class="region-modal" id="region-modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2 class="modal-title" id="modal-title">地区非遗</h2>
+            <div class="modal-body" id="modal-body">
+                <!-- 非遗内容将通过JavaScript动态填充 -->
+            </div>
+        </div>
+    </div>
+
+    <!-- 底部footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>文脉共承</h2>
+                    <p data-lang-key="footer_slogan">传承中华文脉，铸牢共同体意识</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h3 data-lang-key="quick_links">快速链接</h3>
+                        <ul>
+                            <li><a href="index.html" data-lang-key="nav_home">首页</a></li>
+                            <li><a href="video.html" data-lang-key="nav_video">视频课堂</a></li>
+                            <li><a href="community.html" data-lang-key="nav_community">文化社区</a></li>
+                            <li><a href="shop.html" data-lang-key="nav_shop">匠心商城</a></li>
+                        </ul>
+                    </div>
+                    <div class="link-group">
+                        <h3 data-lang-key="about_us">关于我们</h3>
+                        <ul>
+                            <li><a href="#" data-lang-key="about_organization">组织介绍</a></li>
+                            <li><a href="#" data-lang-key="cooperation">合作机构</a></li>
+                            <li><a href="#" data-lang-key="contact_us">联系我们</a></li>
+                        </ul>
+                    </div>
+                    <div class="link-group">
+                        <h3 data-lang-key="legal_info">法律信息</h3>
+                        <ul>
+                            <li><a href="#" data-lang-key="privacy_policy">隐私政策</a></li>
+                            <li><a href="#" data-lang-key="terms_of_service">服务条款</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-lang-key="copyright">© 2026 文脉共承 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+    <script src="js/map.js"></script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人中心 - 文脉共承</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/profile.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>文脉共承</h1>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" class="nav-link" data-lang-key="nav_home">首页</a></li>
+                    <li><a href="video.html" class="nav-link" data-lang-key="nav_video">视频课堂</a></li>
+                    <li><a href="community.html" class="nav-link" data-lang-key="nav_community">文化社区</a></li>
+                    <li><a href="profile.html" class="nav-link active" data-lang-key="nav_profile">个人中心</a></li>
+                    <li><a href="shop.html" class="nav-link" data-lang-key="nav_shop">匠心商城</a></li>
+                    <li><a href="map.html" class="nav-link" data-lang-key="nav_map">文化地图</a></li>
+                </ul>
+            </nav>
+            <div class="nav-right">
+                <a href="profile.html" class="user-avatar">
+                    <i class="fas fa-user-circle"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 个人资料头部 -->
+    <section class="profile-header">
+        <div class="container">
+            <div class="profile-info">
+                <div class="avatar">
+                    <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=traditional%20Chinese%20style%20avatar%20placeholder&image_size=square" alt="用户头像">
+                </div>
+                <div class="user-info">
+                    <h2 class="username">文化爱好者</h2>
+                    <p class="user-meta">
+                        <span class="ethnic">汉族</span>
+                        <span class="hometown">江南</span>
+                    </p>
+                    <p class="user-signature" data-lang-key="default_signature">传承中华文脉，铸牢共同体意识</p>
+                    <button class="edit-btn" data-lang-key="edit_profile">编辑资料</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 数据统计卡片 -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number" id="favorites-count">0</div>
+                    <div class="stat-label" data-lang-key="total_favorites">收藏总数</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="learning-hours">0</div>
+                    <div class="stat-label" data-lang-key="learning_hours">学习时长(小时)</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="posts-count">0</div>
+                    <div class="stat-label" data-lang-key="post_count">发帖数量</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 标签页切换 -->
+    <section class="profile-content">
+        <div class="container">
+            <div class="tab-container">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="favorites" data-lang-key="my_favorites">我的收藏</button>
+                    <button class="tab-btn" data-tab="learning" data-lang-key="learning_history">学习足迹</button>
+                    <button class="tab-btn" data-tab="posts" data-lang-key="my_posts">我的发帖</button>
+                </div>
+                <div class="tab-content">
+                    <!-- 我的收藏 -->
+                    <div class="tab-panel active" id="favorites-panel">
+                        <div class="favorites-grid" id="favorites-grid">
+                            <!-- 收藏内容将通过JS动态生成 -->
+                        </div>
+                    </div>
+                    <!-- 学习足迹 -->
+                    <div class="tab-panel" id="learning-panel">
+                        <div class="learning-grid" id="learning-grid">
+                            <!-- 学习历史将通过JS动态生成 -->
+                        </div>
+                    </div>
+                    <!-- 我的发帖 -->
+                    <div class="tab-panel" id="posts-panel">
+                        <div class="posts-grid" id="posts-grid">
+                            <!-- 发帖内容将通过JS动态生成 -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 底部footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>文脉共承</h2>
+                    <p data-lang-key="footer_slogan">传承中华文脉，铸牢共同体意识</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h3 data-lang-key="quick_links">快速链接</h3>
+                        <ul>
+                            <li><a href="index.html" data-lang-key="nav_home">首页</a></li>
+                            <li><a href="video.html" data-lang-key="nav_video">视频课堂</a></li>
+                            <li><a href="community.html" data-lang-key="nav_community">文化社区</a></li>
+                            <li><a href="shop.html" data-lang-key="nav_shop">匠心商城</a></li>
+                        </ul>
+                    </div>
+                    <div class="link-group">
+                        <h3 data-lang-key="about_us">关于我们</h3>
+                        <ul>
+                            <li><a href="#" data-lang-key="about_organization">组织介绍</a></li>
+                            <li><a href="#" data-lang-key="cooperation">合作机构</a></li>
+                            <li><a href="#" data-lang-key="contact_us">联系我们</a></li>
+                        </ul>
+                    </div>
+                    <div class="link-group">
+                        <h3 data-lang-key="legal_info">法律信息</h3>
+                        <ul>
+                            <li><a href="#" data-lang-key="privacy_policy">隐私政策</a></li>
+                            <li><a href="#" data-lang-key="terms_of_service">服务条款</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-lang-key="copyright">© 2026 文脉共承 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/profile.js"></script>
+</body>
+</html>

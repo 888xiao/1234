@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>帖子详情 - 文脉共承</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/community.css">
+    <!-- Gitalk CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/gitalk@1/dist/gitalk.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>文脉共承</h1>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" class="nav-link" data-lang-key="nav_home">首页</a></li>
+                    <li><a href="video.html" class="nav-link" data-lang-key="nav_video">视频课堂</a></li>
+                    <li><a href="community.html" class="nav-link active" data-lang-key="nav_community">文化社区</a></li>
+                    <li><a href="shop.html" class="nav-link" data-lang-key="nav_shop">匠心商城</a></li>
+                    <li><a href="map.html" class="nav-link" data-lang-key="nav_map">文化地图</a></li>
+                </ul>
+            </nav>
+            <div class="nav-right">
+                <a href="profile.html" class="user-avatar">
+                    <i class="fas fa-user-circle"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 帖子详情 -->
+    <section class="post-detail">
+        <div class="container">
+            <div id="post-detail" class="post-detail-content">
+                <!-- 帖子内容将通过JS动态生成 -->
+            </div>
+            
+            <!-- 评论区 -->
+            <div class="comment-section">
+                <h3 class="section-title">评论区</h3>
+                <div class="comment-form">
+                    <textarea id="comment-content" placeholder="写下你的评论..."></textarea>
+                    <button id="submit-comment" class="submit-btn">发布评论</button>
+                </div>
+                <div id="comments-container" class="comments-container">
+                    <!-- 评论将通过JS动态生成 -->
+                </div>
+            </div>
+            
+            <!-- 相关帖子推荐 -->
+            <div class="related-posts">
+                <h3 class="section-title" data-lang-key="related-posts">相关帖子推荐</h3>
+                <div class="related-posts-grid">
+                    <a href="post.html" class="related-post-item">
+                        <h4>各民族文化交融的历史与现状</h4>
+                        <p>从历史中看各民族文化的交流与融合，探讨当代文化交融的新趋势...</p>
+                    </a>
+                    <a href="post.html" class="related-post-item">
+                        <h4>数字化时代的非遗传承新路径</h4>
+                        <p>利用现代科技手段，为非遗传承开辟新的可能性，让传统文化焕发新生...</p>
+                    </a>
+                    <a href="post.html" class="related-post-item">
+                        <h4>我眼中的家乡非遗文化</h4>
+                        <p>分享我家乡的非遗文化故事，希望更多人了解和关注这些宝贵的文化遗产...</p>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- 评论区 -->
+            <div class="comment-section">
+                <h3 class="section-title" data-lang-key="comments">评论区</h3>
+                <div id="gitalk-container"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 底部footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>文脉共承</h2>
+                    <p data-lang-key="footer-slogan">传承中华文脉，铸牢共同体意识</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h3 data-lang-key="quick-links">快速链接</h3>
+                        <ul>
+                            <li><a href="index.html" data-lang-key="home">首页</a></li>
+                            <li><a href="video.html" data-lang-key="video-class">视频课堂</a></li>
+                            <li><a href="community.html" data-lang-key="culture-community">文化社区</a></li>
+                            <li><a href="#" data-lang-key="crafts-mall">匠心商城</a></li>
+                        </ul>
+                    </div>
+                    <div class="link-group">
+                        <h3 data-lang-key="about-us">关于我们</h3>
+                        <ul>
+                            <li><a href="#" data-lang-key="about-organization">组织介绍</a></li>
+                            <li><a href="#" data-lang-key="cooperation">合作机构</a></li>
+                            <li><a href="#" data-lang-key="contact-us">联系我们</a></li>
+                        </ul>
+                    </div>
+                    <div class="link-group">
+                        <h3 data-lang-key="legal-info">法律信息</h3>
+                        <ul>
+                            <li><a href="#" data-lang-key="privacy-policy">隐私政策</a></li>
+                            <li><a href="#" data-lang-key="terms-of-service">服务条款</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-lang-key="copyright">© 2026 文脉共承 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/user.js"></script>
+    <script src="js/community.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+
+            // 获取URL参数中的帖子ID
+            const urlParams = new URLSearchParams(window.location.search);
+            const postId = parseInt(urlParams.get('id')) || 1;
+
+            // 加载帖子详情
+            loadPostDetail(postId);
+
+            // 绑定评论提交事件
+            document.getElementById('submit-comment').addEventListener('click', function() {
+                const content = document.getElementById('comment-content').value;
+                if (content.trim()) {
+                    submitComment(postId, content);
+                    document.getElementById('comment-content').value = '';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

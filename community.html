@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文化共话 · 图文社区 - 文脉共承</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/community.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>文脉共承</h1>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" class="nav-link" data-lang-key="nav_home">首页</a></li>
+                    <li><a href="video.html" class="nav-link" data-lang-key="nav_video">视频课堂</a></li>
+                    <li><a href="community.html" class="nav-link active" data-lang-key="nav_community">文化社区</a></li>
+                    <li><a href="profile.html" class="nav-link" data-lang-key="nav_profile">个人中心</a></li>
+                    <li><a href="shop.html" class="nav-link" data-lang-key="nav_shop">匠心商城</a></li>
+                    <li><a href="map.html" class="nav-link" data-lang-key="nav_map">文化地图</a></li>
+                </ul>
+            </nav>
+            <div class="nav-right">
+                <a href="profile.html" class="user-avatar">
+                    <i class="fas fa-user-circle"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 页面标题 -->
+    <section class="page-header">
+        <div class="container">
+            <h1 data-lang-key="community_title">文化共话 · 图文社区</h1>
+            <p data-lang-key="community_subtitle">分享非遗文化，交流民族智慧</p>
+        </div>
+    </section>
+
+    <!-- 话题标签区 -->
+    <section class="topic-section">
+        <div class="container">
+            <div class="topic-tags">
+                <a href="#" class="topic-tag active" data-topic="all">全部</a>
+                <a href="#" class="topic-tag" data-topic="community" data-lang-key="topic_community">#中华民族共同体#</a>
+                <a href="#" class="topic-tag" data-topic="hometown" data-lang-key="topic_hometown">#家乡非遗#</a>
+                <a href="#" class="topic-tag" data-topic="exchange" data-lang-key="topic_exchange">#民族文化交融#</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 排序和发帖区 -->
+    <section class="community-header">
+        <div class="container">
+            <div class="sort-options">
+                <button class="sort-btn active" data-sort="hot" data-lang-key="sort_hot">热门</button>
+                <button class="sort-btn" data-sort="latest" data-lang-key="sort_new">最新</button>
+                <button class="sort-btn" data-sort="精华" data-lang-key="sort_essence">精华</button>
+            </div>
+            <a href="https://github.com/your-repo/issues" target="_blank" class="post-btn" data-lang-key="post_button">发布帖子</a>
+        </div>
+    </section>
+
+    <!-- 帖子列表 -->
+    <section class="post-list">
+        <div class="container">
+            <div class="post-grid" id="post-grid">
+                <!-- 帖子卡片将通过JS动态生成 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 底部footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>文脉共承</h2>
+                    <p data-lang-key="footer_slogan">传承中华文脉，铸牢共同体意识</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h3 data-lang-key="quick_links">快速链接</h3>
+                        <ul>
+                            <li><a href="index.html" data-lang-key="nav_home">首页</a></li>
+                            <li><a href="video.html" data-lang-key="nav_video">视频课堂</a></li>
+                            <li><a href="community.html" data-lang-key="nav_community">文化社区</a></li>
+                            <li><a href="shop.html" data-lang-key="nav_shop">匠心商城</a></li>
+                        </ul>
+                    </div>
+                    <div class="link-group">
+                        <h3 data-lang-key="about_us">关于我们</h3>
+                        <ul>
+                            <li><a href="#" data-lang-key="about_organization">组织介绍</a></li>
+                            <li><a href="#" data-lang-key="cooperation">合作机构</a></li>
+                            <li><a href="#" data-lang-key="contact_us">联系我们</a></li>
+                        </ul>
+                    </div>
+                    <div class="link-group">
+                        <h3 data-lang-key="legal_info">法律信息</h3>
+                        <ul>
+                            <li><a href="#" data-lang-key="privacy_policy">隐私政策</a></li>
+                            <li><a href="#" data-lang-key="terms_of_service">服务条款</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-lang-key="copyright">© 2026 文脉共承 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/user.js"></script>
+    <script src="js/community.js"></script>
+    <script src="js/global.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // 登录/注册按钮事件
+            document.getElementById('login-btn').addEventListener('click', function() {
+                window.location.href = 'user.html';
+            });
+
+            document.getElementById('register-btn').addEventListener('click', function() {
+                window.location.href = 'user.html';
+            });
+
+            // 用户菜单切换
+            const userMenuBtn = document.querySelector('.user-menu-btn');
+            const userMenuDropdown = document.querySelector('.user-menu-dropdown');
+
+            if (userMenuBtn) {
+                userMenuBtn.addEventListener('click', function() {
+                    userMenuDropdown.style.display = userMenuDropdown.style.display === 'block' ? 'none' : 'block';
+                });
+
+                // 点击其他地方关闭菜单
+                document.addEventListener('click', function(e) {
+                    if (!e.target.closest('.user-menu')) {
+                        userMenuDropdown.style.display = 'none';
+                    }
+                });
+            }
+
+            // 退出登录
+            document.getElementById('logout-btn').addEventListener('click', function(e) {
+                e.preventDefault();
+                userSystem.logout();
+                window.location.href = 'index.html';
+            });
+
+            // 更新用户等级显示
+            if (userSystem.isLoggedIn()) {
+                const user = userSystem.getCurrentUser();
+                document.getElementById('user-level').textContent = userSystem.getLevelTitle(user.level);
+            }
+        });
+    </script>
+</body>
+</html>

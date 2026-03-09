@@ -1,0 +1,475 @@
+/* 商品分类入口 */
+.category-section {
+    background: #fff;
+    padding: 40px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.category-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+    background: #F5F0E1;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #212121;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.category-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, #C91F37, #D4AF37);
+}
+
+.category-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.category-icon {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.category-icon i {
+    font-size: 2.5rem;
+    color: #D4AF37;
+}
+
+.category-item span {
+    font-size: 16px;
+    font-weight: 500;
+    color: #212121;
+}
+
+/* 商品列表 */
+.product-section {
+    padding: 60px 0;
+    background: #F5F0E1;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.product-card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.product-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, #C91F37, #D4AF37);
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.product-img {
+    height: 120px;
+    overflow: hidden;
+    position: relative;
+}
+
+.product-placeholder {
+    height: 100%;
+    background-color: #D4AF37;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #C91F37;
+}
+
+.product-placeholder i {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.product-placeholder span {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.favorite-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgba(255,255,255,0.9);
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 18px;
+}
+
+.favorite-btn:hover {
+    background: #C91F37;
+    color: #F5F0E1;
+}
+
+.favorite-btn.active {
+    background: #C91F37;
+    color: #F5F0E1;
+}
+
+.product-info {
+    padding: 20px;
+}
+
+.product-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.product-tag {
+    display: inline-block;
+    background: #C91F37;
+    color: #F5F0E1;
+    padding: 3px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.product-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #212121;
+    line-height: 1.4;
+}
+
+.product-price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #C91F37;
+    margin-bottom: 15px;
+}
+
+.product-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.buy-btn {
+    flex: 1;
+    background: linear-gradient(135deg, #C91F37, #D4AF37);
+    color: #F5F0E1;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.buy-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(201, 31, 55, 0.3);
+}
+
+.detail-btn {
+    background: #F5F0E1;
+    color: #212121;
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.detail-btn:hover {
+    background: #e8dfc5;
+    border-color: #C91F37;
+    color: #C91F37;
+}
+
+/* 同心好物专题区 */
+.featured-section {
+    padding: 60px 0;
+    background: #fff;
+}
+
+.featured-content {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    background: #F5F0E1;
+    border-radius: 10px;
+    padding: 40px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.featured-img {
+    flex: 1;
+    height: 120px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.product-placeholder {
+    height: 100%;
+    background-color: #D4AF37;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #C91F37;
+}
+
+.product-placeholder i {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.product-placeholder span {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.featured-text {
+    flex: 1;
+}
+
+.featured-text h3 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #C91F37;
+}
+
+.featured-text p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    color: #212121;
+}
+
+.featured-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #C91F37, #D4AF37);
+    color: #F5F0E1;
+    padding: 12px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 10px rgba(201, 31, 55, 0.3);
+}
+
+.featured-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(201, 31, 55, 0.4);
+}
+
+/* 商品详情弹窗 */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+    overflow: auto;
+}
+
+.modal-content {
+    background-color: #fff;
+    margin: 10% auto;
+    padding: 30px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 800px;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #999;
+    transition: color 0.3s ease;
+}
+
+.close-btn:hover {
+    color: #C91F37;
+}
+
+.modal-body {
+    display: flex;
+    gap: 30px;
+}
+
+.modal-img {
+    flex: 1;
+    max-width: 400px;
+}
+
+.modal-img img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.modal-info {
+    flex: 1;
+}
+
+.modal-info h2 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #212121;
+}
+
+.modal-info .product-tags {
+    margin-bottom: 20px;
+}
+
+.modal-info .product-price {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.modal-info p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    color: #666;
+}
+
+.modal-actions {
+    display: flex;
+    gap: 15px;
+}
+
+.modal-actions .buy-btn {
+    flex: 1;
+}
+
+/* 响应式设计 */
+@media (max-width: 1200px) {
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
+    .product-grid {
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 20px;
+    }
+    
+    .featured-content {
+        gap: 30px;
+        padding: 30px;
+    }
+}
+
+@media (max-width: 992px) {
+    .featured-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .featured-img,
+    .featured-text {
+        flex: none;
+        width: 100%;
+    }
+    
+    .modal-body {
+        flex-direction: column;
+    }
+    
+    .modal-img {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .category-section {
+        padding: 30px 0;
+    }
+    
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .product-section {
+        padding: 40px 0;
+    }
+    
+    .product-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .featured-section {
+        padding: 40px 0;
+    }
+    
+    .modal-content {
+        width: 90%;
+        margin: 20% auto;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .product-actions {
+        flex-direction: column;
+    }
+    
+    .modal-actions {
+        flex-direction: column;
+    }
+}

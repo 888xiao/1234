@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>匠心好物 · 非遗商城 - 文脉共承</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/shop.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>文脉共承</h1>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" class="nav-link" data-lang-key="nav_home">首页</a></li>
+                    <li><a href="video.html" class="nav-link" data-lang-key="nav_video">视频课堂</a></li>
+                    <li><a href="community.html" class="nav-link" data-lang-key="nav_community">文化社区</a></li>
+                    <li><a href="profile.html" class="nav-link" data-lang-key="nav_profile">个人中心</a></li>
+                    <li><a href="shop.html" class="nav-link active" data-lang-key="nav_shop">匠心商城</a></li>
+                    <li><a href="map.html" class="nav-link" data-lang-key="nav_map">文化地图</a></li>
+                </ul>
+            </nav>
+            <div class="nav-right">
+                <a href="profile.html" class="user-avatar">
+                    <i class="fas fa-user-circle"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 页面标题 -->
+    <section class="page-header">
+        <div class="container">
+            <h1 data-lang-key="shop_title">匠心好物 · 非遗商城</h1>
+            <p data-lang-key="shop_subtitle">精选民族手作，传递文化温度</p>
+        </div>
+    </section>
+
+    <!-- 商品分类入口 -->
+    <section class="category-section">
+        <div class="container">
+            <div class="category-grid">
+                <a href="#" class="category-item" data-category="ethnic">
+                    <div class="category-icon">
+                        <i class="fas fa-hands"></i>
+                    </div>
+                    <span data-lang-key="category_handmade">民族手作</span>
+                </a>
+                <a href="#" class="category-item" data-category="regional">
+                    <div class="category-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <span data-lang-key="category_cultural">地域文创</span>
+                </a>
+                <a href="#" class="category-item" data-category="master">
+                    <div class="category-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <span data-lang-key="category_master">传承人手作</span>
+                </a>
+                <a href="#" class="category-item" data-category="community">
+                    <div class="category-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <span data-lang-key="category_collaboration">共同体联名款</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 商品列表 -->
+    <section class="product-section">
+        <div class="container">
+            <h2 class="section-title" data-lang-key="shop_title">商品列表</h2>
+            <div class="product-grid" id="product-grid">
+                <!-- 商品卡片将通过JS动态生成 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 同心好物专题区 -->
+    <section class="featured-section">
+        <div class="container">
+            <h2 class="section-title" data-lang-key="同心_goods">同心好物 · 多民族文创组合</h2>
+            <div class="featured-content">
+                <div class="featured-img">
+                    <div class="product-placeholder">
+                        <i class="fas fa-gem"></i>
+                        <span>非遗好物</span>
+                    </div>
+                </div>
+                <div class="featured-text">
+                    <h3 data-lang-key="multi_ethnic_creation">中华民族共同体文创套装</h3>
+                    <p data-lang-key="multi_ethnic_creation">融合各民族文化元素的文创套装，包含汉族剪纸、蒙古族银饰、藏族唐卡等多种非遗手作，展现中华民族文化的多样性和统一性。</p>
+                    <a href="#" class="featured-btn" data-lang-key="buy_now">查看详情</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 底部footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>文脉共承</h2>
+                    <p data-lang-key="footer_slogan">传承中华文脉，铸牢共同体意识</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h3 data-lang-key="quick_links">快速链接</h3>
+                        <ul>
+                            <li><a href="index.html" data-lang-key="nav_home">首页</a></li>
+                            <li><a href="video.html" data-lang-key="nav_video">视频课堂</a></li>
+                            <li><a href="community.html" data-lang-key="nav_community">文化社区</a></li>
+                            <li><a href="shop.html" data-lang-key="nav_shop">匠心商城</a></li>
+                        </ul>
+                    </div>
+                    <div class="link-group">
+                        <h3 data-lang-key="about_us">关于我们</h3>
+                        <ul>
+                            <li><a href="#" data-lang-key="about_organization">组织介绍</a></li>
+                            <li><a href="#" data-lang-key="cooperation">合作机构</a></li>
+                            <li><a href="#" data-lang-key="contact_us">联系我们</a></li>
+                        </ul>
+                    </div>
+                    <div class="link-group">
+                        <h3 data-lang-key="legal_info">法律信息</h3>
+                        <ul>
+                            <li><a href="#" data-lang-key="privacy_policy">隐私政策</a></li>
+                            <li><a href="#" data-lang-key="terms_of_service">服务条款</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-lang-key="copyright">© 2026 文脉共承 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 商品详情弹窗 -->
+    <div class="modal" id="product-modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-body" id="modal-body">
+                <!-- 弹窗内容将通过JS动态生成 -->
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/shop.js"></script>
+    <script src="js/global.js"></script>
+</body>
+</html>
